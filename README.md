@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_grouse_9645), commi
 |---|---|---|---|
 | [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-10-11 |
 | [The Forward Fill](./practice/python/the-forward-fill) | Python | Easy | 2026-10-10 |
-| [The Long Run](./practice/python/the-long-run) | Python | Easy | 2026-10-10 |
+| [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-10 |
 | [The Rolling Peak](./practice/python/the-rolling-peak) | Python | Medium | 2026-10-10 |
 | [The Window Cleaner](./practice/python/the-window-cleaner) | Python | Medium | 2026-10-10 |
 
