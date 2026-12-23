@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_grouse_9645), commi
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [The Event Bucketer](./practice/python/the-event-bucketer) | Python | Easy | 2026-10-11 |
+| [The Loudest Hour](./practice/python/the-loudest-hour) | Python | Easy | 2026-10-11 |
 | [Until Further Notice](./practice/python/until-further-notice) | Python | Easy | 2026-10-10 |
 | [The Long Run](./practice/python/the-long-run) | Python | Medium | 2026-10-10 |
 | [A Good Run](./practice/python/a-good-run) | Python | Medium | 2026-10-10 |
